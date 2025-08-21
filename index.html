@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Cat Photo App</title>
+  </head>
+  <body>
+    <h1>Hello world</h1>
+    <h2>Cat Photo app</h2>
+    <main>
+      <h3>Cat Photos</h3>
+      <!-- todo add link to cat photos -->
+      <p>
+        Click here to view more
+        <a href="#" target="_blank">cat photos.</a>
+      </p>
+      <a href="#" target="_blank">
+        <img src="https://bit.ly/fcc-relaxing-cat" alt="a cat relaxing" />
+      </a>
+      <h3>Cat Lists</h3>
+      <div class="lists">
+        <p>Things cats <em>love:</em></p>
+        <ul>
+          <li>Catnip</li>
+          <li>Laser pointers</li>
+          <li>Lasagna</li>
+        </ul>
+        <img
+          src="https://cdn.freecodecamp.org/youtube/html-course/lasagna.jpg"
+          alt="lasagna"
+        />
+        <p>Things cats <strong>hate:</strong></p>
+        <ol>
+          <li>flea treatment</li>
+          <li>thunder</li>
+          <li>other cats</li>
+        </ol>
+      </div>
+      <img
+        src="https://cdn.freecodecamp.org/youtube/html-course/cats.jpg"
+        alt="cats"
+      />
+      <form action="/submit-cat-photo">
+        <label
+          ><input
+            id="indoor"
+            for="indoor"
+            type="radio"
+            name="indoor-outdoor"
+            checked
+          />
+          indoor </label
+        ><br />
+        <label
+          ><input
+            id="outdoor"
+            for="outdoor"
+            type="radio"
+            name="indoor-outdoor"
+          />
+          outdoor</label
+        ><br />
+        <label for="loving"
+          ><input type="checkbox" id="loving" name="personality" checked />
+          loving</label
+        ><br />
+        <label for="lazy"
+          ><input type="checkbox" id="lazy" name="personality" /> lazy</label
+        ><br />
+        <label for="energetic"
+          ><input type="checkbox" id="energetic" name="personality" />
+          energetic</label
+        ><br />
+        <input type="text" placeholder="cat photo URL" required />
+        <br />
+        <button type="submit">Submit</button>
+      </form>
+    </main>
+    <footer>
+      <p><small>Copyright Cat Photo App 2025</small></p>
+    </footer>
+  </body>
+</html>
